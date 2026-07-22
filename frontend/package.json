@@ -23,7 +23,7 @@
     "@vueuse/core": "^10.11.1",
     "@wangeditor/editor": "^5.1.23",
     "@wangeditor/editor-for-vue": "^5.1.12",
-    "axios": "^1.7.7",
+    "axios": "^1.18.0",
     "jszip": "^3.10.1",
     "mail-parser-wasm": "^0.1.8",
     "naive-ui": "^2.40.1",
